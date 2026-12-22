@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PulsoRío · Guía</title><meta name="description" content="PulsoRío Conocé el río antes de entrar. Estado de hoy de cada balneario y avisos de crecida, en el celular, para vecinos, turistas, guardavidas, municipios">
+<link rel="icon" href="img/icon.svg" type="image/svg+xml"><link rel="stylesheet" href="guia.css"></head>
+<body data-raiz=""><a class="saltar" href="#contenido">Saltar al contenido</a>
+<header class="top"><button class="menu-btn" id="menuBtn" aria-controls="lateral" aria-expanded="false">☰ Menú</button>
+<a class="marca" href="index.html"><img src="img/icon.svg" alt="" width="34" height="34">PulsoRío <span class="txt-guia"><small>Guía</small></span></a>
+<div class="buscador" role="search"><label for="buscar" class="saltar">Buscar en la guía</label><input id="buscar" type="search" placeholder="Buscar…" autocomplete="off" aria-controls="resultados"><div class="resultados" id="resultados" aria-live="polite"></div></div></header>
+<div class="cuerpo"><nav class="lateral" id="lateral" aria-label="Contenido de la guía"><ul><li class="abierto"><a href="index.html" aria-current="page"><span class="ico" aria-hidden="true">🏠</span>Inicio</a></li><li class="destacado"><a href="demo.html"><span class="ico" aria-hidden="true">🧪</span>Acceso de prueba (demo)</a></li><li class="grupo"><a href="ciudadano/index.html"><span class="ico" aria-hidden="true">🏖️</span>Ciudadano</a><ul><li><a href="ciudadano/index.html">Resumen y semáforo</a></li><li><a href="ciudadano/mapa.html">El mapa y «¿Dónde estoy?»</a></li><li><a href="ciudadano/ficha.html">El QR y la ficha del balneario</a></li><li><a href="ciudadano/avisos.html">Avisos en el celular e instalación</a></li><li><a href="ciudadano/reportar.html">Reportar lo que ves</a></li><li><a href="ciudadano/crecida.html">Si aparece «CRECIDA EN CURSO»</a></li></ul></li><li class="grupo"><a href="guardavidas/index.html"><span class="ico" aria-hidden="true">🛟</span>Guardavidas</a><ul><li><a href="guardavidas/index.html">Resumen</a></li><li><a href="guardavidas/ingresar.html">Ingresar</a></li><li><a href="guardavidas/parte.html">Cargar el parte del día</a></li><li><a href="guardavidas/crecida.html">Si el río está creciendo</a></li><li><a href="guardavidas/novedades.html">Otras novedades y clima</a></li></ul></li><li class="grupo"><a href="municipio/index.html"><span class="ico" aria-hidden="true">🏛️</span>Municipio</a><ul><li><a href="municipio/index.html">Resumen</a></li><li><a href="municipio/ingresar.html">Ingresar</a></li><li><a href="municipio/hoy.html">Pestaña Hoy: estado y alertas</a></li><li><a href="municipio/balnearios.html">Balnearios y mapa (áreas de baño)</a></li><li><a href="municipio/habilitacion.html">Habilitación y análisis de agua</a></li><li><a href="municipio/novedades.html">Novedades</a></li><li><a href="municipio/reportes.html">Reportes de vecinos</a></li><li><a href="municipio/carteles.html">Carteles QR</a></li><li><a href="municipio/estadisticas.html">Estadísticas y pantalla pública</a></li></ul></li><li class="grupo"><a href="coordinacion/index.html"><span class="ico" aria-hidden="true">🗺️</span>Coordinación</a><ul><li><a href="coordinacion/index.html">Resumen</a></li><li><a href="coordinacion/ingresar.html">Ingresar</a></li><li><a href="coordinacion/tablero.html">Tablero de coordinación</a></li><li><a href="coordinacion/alertas.html">Alertas (incluida la automática del INA)</a></li><li><a href="coordinacion/localidades.html">Gestionar una localidad y revisar reportes</a></li><li><a href="coordinacion/estadisticas.html">Estadísticas y CSV</a></li><li><a href="coordinacion/pantallas.html">Pantallas públicas (TV)</a></li><li><a href="coordinacion/reglas.html">Plazos y reglas</a></li><li><a href="coordinacion/auditoria.html">Auditoría</a></li><li><a href="coordinacion/usuarios.html">Usuarios y claves</a></li></ul></li><li class=""><a href="glosario.html"><span class="ico" aria-hidden="true">📖</span>Glosario</a></li><li class=""><a href="faq.html"><span class="ico" aria-hidden="true">❓</span>Preguntas frecuentes</a></li><li class=""><a href="tecnicos.html"><span class="ico" aria-hidden="true">⚙️</span>Para técnicos</a></li><li class=""><a href="descargas.html"><span class="ico" aria-hidden="true">📄</span>Descargas</a></li></ul><div class="pie-lat">PulsoRío · Conocé el río antes de entrar.<br>Informa, no certifica.</div></nav>
+<main id="contenido"><nav class="migas" aria-label="Ubicación"><span aria-current="page">Inicio</span></nav>
+
+<div class="hero"><img src="img/icon.svg" alt="" width="92" height="92"><div>
+<h1>PulsoRío</h1><p class="lema">Conocé el río antes de entrar.</p>
+<p>Estado de hoy de cada balneario y avisos de crecida, en el celular, para vecinos, turistas, guardavidas, municipios y la provincia. Piloto en el río Anisacate (Córdoba).</p>
+<div class="acciones"><a class="boton" href="demo.html">Probar la demo</a><a class="boton sec" href="#por-donde-empezar">¿Por dónde empiezo?</a></div></div></div>
+
+<h2 id="problema">El problema</h2>
+<p>En los ríos de las sierras de Córdoba el agua puede subir <b>en minutos</b>, aunque en el balneario no llueva: la tormenta cae aguas arriba y la crecida baja de golpe. El 9 de diciembre de 2026, en el río Anisacate, una crecida repentina se llevó la vida de una niña y de una religiosa en un sector <b>no habilitado</b> para bañarse.</p>
+<p>Hasta ahora no había un lugar único donde ver, antes de meterse al agua, si un lugar está habilitado, si hay guardavidas, cómo viene el río más arriba y si hay un aviso de crecida. PulsoRío junta esa información y la muestra simple, con un semáforo.</p>
+
+<h2 id="como-funciona">Cómo funciona</h2>
+<div class="tarjetas">
+<div class="tarjeta"><h3>📡 Datos oficiales</h3><p>Nivel del río del <b>INA</b> (Instituto Nacional del Agua) en Santa Ana, aguas arriba; alertas del <b>SMN</b>; lluvia y pronóstico de <b>Open‑Meteo</b>. Se consultan solos, cada 15 minutos.</p></div>
+<div class="tarjeta"><h3>👀 Información del lugar</h3><p>Habilitaciones y análisis de agua que carga el <b>municipio</b>, y el <b>parte diario</b> del guardavidas desde su celular.</p></div>
+<div class="tarjeta"><h3>🌊 Aguas abajo</h3><p>Una crecida avisada en una localidad pone en rojo esa localidad <b>y todas las de aguas abajo</b>: La Serranita → Villa Los Aromos → Villa La Bolsa → Anisacate → Dique Chico.</p></div>
+<div class="tarjeta"><h3>🚦 Semáforo de dos capas</h3><p><b>¿Está permitido?</b> (habilitación municipal y provincial) y <b>¿está apto hoy?</b> (guardavidas, río, clima, agua). Un lugar no permitido nunca aparece verde.</p></div>
+<div class="tarjeta"><h3>🔳 QR por balneario</h3><p>Cada balneario tiene un cartel con QR que abre su ficha. No hace falta usuario ni descargar nada.</p></div>
+<div class="tarjeta"><h3>🔔 Avisos y pantallas</h3><p>Avisos en el celular (push) aunque la web esté cerrada, y <b>pantallas para TV</b> en oficinas de turismo y paradores.</p></div>
+</div>
+<h3 id="semaforo">El semáforo</h3>
+<div class="semaforo"><div class="s-verde"><b>Verde · Apto</b>Habilitado y con autorización provincial, guardavidas en horario, parte del día cargado y sin alertas.</div><div class="s-amarillo"><b>Amarillo · Precaución</b>Lluvia fuerte aguas arriba, alerta del SMN, río alto, aviso del guardavidas o análisis de agua viejo.</div><div class="s-rojo"><b>Rojo · No apto / No permitido</b>Crecida, cierre, agua no apta, sector no habilitado, sin autorización provincial o fuera del horario de guardavidas.</div><div class="s-gris"><b>Gris · Sin datos</b>Nadie confirmó el estado en las últimas 24 h. No lo tomes como bueno.</div></div>
+<p>Cada estado dice el <b>motivo</b> y <b>hace cuánto</b> se actualizó. Si un dato vence, el lugar pasa a gris, nunca a verde: el sistema no da por bueno lo que no sabe.</p>
+<div class="nota"><p>PulsoRío <b>informa, no certifica</b>. El estado ayuda a decidir, pero no garantiza que el río sea seguro: siempre mandan los guardavidas, las banderas y la señalización. Ante una emergencia, llamá al <b>911</b>.</p></div>
+
+<h2 id="productos">Los tres productos</h2>
+<div class="tabla"><table><tr><th>Producto</th><th>Para quién</th><th>Qué hace</th></tr>
+<tr><td><b>PulsoRío Ciudadano</b></td><td>Vecinos y turistas</td><td>Mapa del río con el semáforo, ficha de cada balneario (QR), «¿Dónde estoy?», avisos al celular, reportes. Sin usuario.</td></tr>
+<tr><td><b>PulsoRío Gestión</b></td><td>Guardavidas y municipios</td><td>Parte diario, botón de crecida, alertas locales, habilitaciones, análisis de agua, novedades, reportes de vecinos, carteles QR.</td></tr>
+<tr><td><b>PulsoRío Provincia</b></td><td>Coordinación regional</td><td>Tablero de todo el tramo, alertas generales y automáticas (INA), reglas del semáforo, estadísticas y CSV, pantallas públicas, auditoría.</td></tr></table></div>
+
+<h2 id="roles">Roles</h2>
+<div class="tabla"><table><tr><th>Rol</th><th>Entra con</th><th>Ve y hace</th></tr>
+<tr><td>Ciudadano</td><td>Nada: abre la web o escanea el QR</td><td>Consulta, activa avisos y reporta.</td></tr>
+<tr><td>Guardavidas</td><td>Usuario <code>gv-</code> + localidad</td><td>Carga el parte de los balnearios de su localidad y reporta crecidas.</td></tr>
+<tr><td>Municipio</td><td>Usuario con el nombre de la localidad</td><td>Gestiona solo su localidad.</td></tr>
+<tr><td>Coordinación</td><td>Usuario <code>coordinacion</code></td><td>Todo el tramo, todas las localidades.</td></tr></table></div>
+
+<h2 id="por-donde-empezar">Por dónde empezar según quién sos</h2>
+<div class="tarjetas">
+<a class="tarjeta" href="ciudadano/index.html"><h3>🏖️ Voy al río</h3><p>Vecino o turista: cómo leer el semáforo, usar el QR y recibir avisos.</p><span class="ir">Guía ciudadana ›</span></a>
+<a class="tarjeta" href="guardavidas/index.html"><h3>🛟 Soy guardavidas</h3><p>El parte del día en menos de un minuto y el botón de crecida.</p><span class="ir">Guía guardavidas ›</span></a>
+<a class="tarjeta" href="municipio/index.html"><h3>🏛️ Trabajo en un municipio</h3><p>Alertas, habilitaciones, análisis de agua, novedades, reportes y carteles.</p><span class="ir">Guía municipio ›</span></a>
+<a class="tarjeta" href="coordinacion/index.html"><h3>🗺️ Coordino el tramo</h3><p>Tablero regional, alerta automática del INA, reglas, estadísticas y pantallas.</p><span class="ir">Guía coordinación ›</span></a>
+<a class="tarjeta" href="demo.html"><h3>🧪 Quiero probarlo</h3><p>Instancia de demostración con usuarios de prueba para cada rol.</p><span class="ir">Acceso de prueba ›</span></a>
+<a class="tarjeta" href="tecnicos.html"><h3>⚙️ Soy técnico</h3><p>Arquitectura y seguridad en general.</p><span class="ir">Para técnicos ›</span></a>
+</div>
+
+<h2 id="mapa-del-sitio">Mapa de esta guía</h2>
+<ul>
+<li><a href="demo.html">Acceso de prueba (demo)</a>: usuarios, enlaces directos y recorridos sugeridos.</li>
+<li><a href="ciudadano/index.html">Ciudadano</a>: <a href="ciudadano/mapa.html">mapa y «¿Dónde estoy?»</a>, <a href="ciudadano/ficha.html">QR y ficha</a>, <a href="ciudadano/avisos.html">avisos e instalación</a>, <a href="ciudadano/reportar.html">reportar</a>, <a href="ciudadano/crecida.html">si hay crecida</a>.</li>
+<li><a href="guardavidas/index.html">Guardavidas</a>: <a href="guardavidas/ingresar.html">ingresar</a>, <a href="guardavidas/parte.html">parte del día</a>, <a href="guardavidas/crecida.html">reportar crecida</a>, <a href="guardavidas/novedades.html">otras novedades</a>.</li>
+<li><a href="municipio/index.html">Municipio</a>: <a href="municipio/ingresar.html">ingresar</a>, <a href="municipio/hoy.html">Hoy y alertas</a>, <a href="municipio/balnearios.html">balnearios y mapa</a>, <a href="municipio/habilitacion.html">habilitación y agua</a>, <a href="municipio/novedades.html">novedades</a>, <a href="municipio/reportes.html">reportes</a>, <a href="municipio/carteles.html">carteles QR</a>, <a href="municipio/estadisticas.html">estadísticas y pantalla</a>.</li>
+<li><a href="coordinacion/index.html">Coordinación</a>: <a href="coordinacion/tablero.html">tablero</a>, <a href="coordinacion/alertas.html">alertas e INA</a>, <a href="coordinacion/localidades.html">gestionar una localidad</a>, <a href="coordinacion/estadisticas.html">estadísticas</a>, <a href="coordinacion/pantallas.html">pantallas</a>, <a href="coordinacion/reglas.html">plazos y reglas</a>, <a href="coordinacion/auditoria.html">auditoría</a>, <a href="coordinacion/usuarios.html">usuarios y claves</a>.</li>
+<li><a href="glosario.html">Glosario</a>, <a href="faq.html">Preguntas frecuentes</a>, <a href="tecnicos.html">Para técnicos</a> y <a href="descargas.html">Descargas (PDF)</a>.</li>
+</ul>
+<nav class="anterior-siguiente" aria-label="Anterior y siguiente"><a class="sig" href="demo.html" rel="next"><small>Siguiente ›</small><b>Acceso de prueba (demo)</b></a></nav>
+<p class="pie">PulsoRío · Conocé el río antes de entrar. PulsoRío informa, no certifica: respetá siempre a los guardavidas, las banderas y la señalización. Emergencias: 911.</p>
+</main></div>
+<script src="buscar-indice.js"></script><script src="guia.js"></script></body></html>
