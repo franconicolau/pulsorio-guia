@@ -1,0 +1,252 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cómo funciona PulsoRío (diagrama) · Guía de PulsoRío</title><meta name="description" content="El proceso principal en dos diagramas: cómo se arma cada día el semáforo de cada balneario y qué pasa cuando viene una crecida. Es la versión para pantalla">
+<link rel="icon" href="img/icon.svg" type="image/svg+xml"><link rel="stylesheet" href="guia.css"></head>
+<body data-raiz=""><a class="saltar" href="#contenido">Saltar al contenido</a>
+<header class="top"><button class="menu-btn" id="menuBtn" aria-controls="lateral" aria-expanded="false">☰ Menú</button>
+<a class="marca" href="index.html"><img src="img/icon.svg" alt="" width="34" height="34">PulsoRío <span class="txt-guia"><small>Guía</small></span></a>
+<div class="buscador" role="search"><label for="buscar" class="saltar">Buscar en la guía</label><input id="buscar" type="search" placeholder="Buscar…" autocomplete="off" aria-controls="resultados"><div class="resultados" id="resultados" aria-live="polite"></div></div></header>
+<div class="cuerpo"><nav class="lateral" id="lateral" aria-label="Contenido de la guía"><ul><li class=""><a href="index.html"><span class="ico" aria-hidden="true">🏠</span>Inicio</a></li><li class="destacado"><a href="demo.html"><span class="ico" aria-hidden="true">🧪</span>Acceso de prueba (demo)</a></li><li class="abierto"><a href="flujo.html" aria-current="page"><span class="ico" aria-hidden="true">🔀</span>Cómo funciona</a></li><li class="grupo"><a href="ciudadano/index.html"><span class="ico" aria-hidden="true">🏖️</span>Ciudadano</a><ul><li><a href="ciudadano/index.html">Resumen y semáforo</a></li><li><a href="ciudadano/mapa.html">El mapa, la lista y «¿Dónde estoy?»</a></li><li><a href="ciudadano/ficha.html">El QR y la ficha del balneario</a></li><li><a href="ciudadano/avisos.html">«Avisarme» e instalación</a></li><li><a href="ciudadano/reportar.html">Reportar algo raro</a></li><li><a href="ciudadano/crecida.html">Si aparece «Crecida en curso»</a></li></ul></li><li class="grupo"><a href="guardavidas/index.html"><span class="ico" aria-hidden="true">🛟</span>Guardavidas</a><ul><li><a href="guardavidas/index.html">Resumen</a></li><li><a href="guardavidas/ingresar.html">Ingresar y Tu cuenta</a></li><li><a href="guardavidas/parte.html">El parte en tres pasos</a></li><li><a href="guardavidas/crecida.html">Si el río está creciendo</a></li><li><a href="guardavidas/novedades.html">Otras novedades y clima</a></li></ul></li><li class="grupo"><a href="municipio/index.html"><span class="ico" aria-hidden="true">🏛️</span>Municipio</a><ul><li><a href="municipio/index.html">Resumen</a></li><li><a href="municipio/ingresar.html">Ingresar y Tu cuenta</a></li><li><a href="municipio/hoy.html">Hoy: lo que necesita tu atención y las alertas</a></li><li><a href="municipio/balnearios.html">Lugares y mapa (áreas de baño)</a></li><li><a href="municipio/habilitacion.html">Habilitación y análisis de agua</a></li><li><a href="municipio/novedades.html">Novedades</a></li><li><a href="municipio/reportes.html">Reportes de vecinos</a></li><li><a href="municipio/carteles.html">Carteles QR</a></li><li><a href="municipio/estadisticas.html">Estadísticas y pantalla pública</a></li></ul></li><li class="grupo"><a href="coordinacion/index.html"><span class="ico" aria-hidden="true">🗺️</span>Coordinación</a><ul><li><a href="coordinacion/index.html">Resumen</a></li><li><a href="coordinacion/ingresar.html">Ingresar</a></li><li><a href="coordinacion/tablero.html">Tablero</a></li><li><a href="coordinacion/alertas.html">Alertas (incluida la automática del INA)</a></li><li><a href="coordinacion/localidades.html">Entrar a una localidad y revisar reportes</a></li><li><a href="coordinacion/estadisticas.html">Estadísticas y CSV</a></li><li><a href="coordinacion/pantallas.html">Pantallas públicas (TV)</a></li><li><a href="coordinacion/reglas.html">Reglas del semáforo</a></li><li><a href="coordinacion/seguridad.html">Seguridad</a></li><li><a href="coordinacion/auditoria.html">Auditoría</a></li><li><a href="coordinacion/usuarios.html">Usuarios y claves</a></li></ul></li><li class=""><a href="cadena.html"><span class="ico" aria-hidden="true">🌊</span>Cadena de crecida</a></li><li class="grupo"><a href="administracion/index.html"><span class="ico" aria-hidden="true">🔑</span>Administración PulsoRío</a><ul><li><a href="administracion/index.html">Resumen e ingreso</a></li><li><a href="administracion/municipios.html">Municipios: alta, modificación y suspensión</a></li><li><a href="administracion/usuarios.html">Usuarios: alta, baja y claves</a></li><li><a href="administracion/rios.html">Ríos y estaciones</a></li><li><a href="administracion/simulador.html">Simulador (solo en la demo)</a></li></ul></li><li class=""><a href="glosario.html"><span class="ico" aria-hidden="true">📖</span>Glosario</a></li><li class=""><a href="faq.html"><span class="ico" aria-hidden="true">❓</span>Preguntas frecuentes</a></li><li class=""><a href="tecnicos.html"><span class="ico" aria-hidden="true">⚙️</span>Para técnicos</a></li><li class=""><a href="descargas.html"><span class="ico" aria-hidden="true">📄</span>Descargas</a></li></ul><div class="pie-lat">PulsoRío · Conocé el río antes de entrar.<br>Informa, no certifica.</div></nav>
+<main id="contenido"><nav class="migas" aria-label="Ubicación"><a href="index.html">Inicio</a> › <span aria-current="page">Cómo funciona</span></nav>
+<h1>Cómo funciona PulsoRío (diagrama)</h1>
+<p class="intro">El proceso principal en dos diagramas: cómo se arma cada día el semáforo de cada balneario y qué pasa cuando viene una crecida. Es la versión para pantalla de <a href="descargas/PulsoRio-flujo-proceso.pdf">este PDF</a>.</p>
+<style>.flujo svg{width:100%;height:auto}.flujo .caja{fill:#fff;stroke:#0b3d6e;stroke-width:1.6;rx:10}.flujo .t{font-size:13px;fill:#10233a}.flujo .tb{font-size:14px;font-weight:700;fill:#0b3d6e}.flujo .tc{font-size:12px;fill:#4a5d72}.flujo .fl{stroke:#0b3d6e;stroke-width:2;fill:none;marker-end:url(#f)}.flujo .fl2{stroke:#a3121b;stroke-width:2.4;fill:none;marker-end:url(#fr)}.flujo .fl3{stroke:#8a93a0;stroke-width:1.6;fill:none;stroke-dasharray:6 4;marker-end:url(#fg)}.flujo .zona{fill:#f2f6fb;stroke:none}.flujo .zr{fill:#fdf0f0;stroke:none}.flujo .zt{font-size:12px;font-weight:700;fill:#6b7f95;letter-spacing:.06em}.flujo .rojo{fill:#a3121b}.flujo .ambar{fill:#b45309}.flujo .verde{fill:#15803d}.flujo .gris{fill:#5b6572}.flujo .cr{fill:#fff;stroke:#a3121b;stroke-width:2;rx:10}.flujo .trd{font-size:14px;font-weight:700;fill:#a3121b}.flujo .nota{font-size:11.5px;fill:#4a5d72}.flujo-defs{position:absolute;width:0;height:0}.flujo svg{width:100%;height:auto;background:#fff;border:1px solid #cdd7e1;border-radius:10px}</style>
+<svg width="0" height="0" class="flujo-defs" aria-hidden="true"><defs>
+<marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#0b3d6e"/></marker>
+<marker id="fr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#a3121b"/></marker>
+<marker id="fg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#8a93a0"/></marker>
+</defs></svg>
+<section class="flujo"><h2>1 · El día a día: cómo se arma el semáforo de cada balneario</h2>
+<p>Cada pocos minutos PulsoRío junta datos oficiales y lo que carga la gente en el lugar, aplica las reglas y publica un estado simple por balneario.</p>
+<svg viewBox="0 0 1100 560">
+ <!-- zonas -->
+ <rect class="zona" x="10" y="10" width="300" height="540" rx="14"/>
+ <rect class="zona" x="400" y="10" width="300" height="540" rx="14"/>
+ <rect class="zona" x="790" y="10" width="300" height="540" rx="14"/>
+ <text class="zt" x="26" y="36">1 · ENTRAN LOS DATOS</text>
+ <text class="zt" x="416" y="36">2 · PULSORÍO DECIDE</text>
+ <text class="zt" x="806" y="36">3 · LO VE LA GENTE</text>
+
+ <!-- fuentes automáticas -->
+ <rect class="caja" x="26" y="52" width="268" height="118"/>
+ <text class="tb" x="40" y="76">Fuentes oficiales (automático)</text>
+ <text class="t" x="40" y="99">• APRHI: nivel y lluvia, cada 10 min</text>
+ <text class="t" x="40" y="119">• INA: nivel y lluvia</text>
+ <text class="t" x="40" y="139">• Servicio Meteorológico: alertas</text>
+ <text class="t" x="40" y="159">• Open-Meteo: solo pronóstico</text>
+
+ <rect class="caja" x="26" y="186" width="268" height="98"/>
+ <text class="tb" x="40" y="210">Guardavidas (en la orilla)</text>
+ <text class="t" x="40" y="233">• Parte diario: apto, precaución,</text>
+ <text class="t" x="40" y="252">  cerrado, nivel, guardavidas presente</text>
+ <text class="t" x="40" y="272">• Botón de crecida</text>
+
+ <rect class="caja" x="26" y="300" width="268" height="118"/>
+ <text class="tb" x="40" y="324">Municipio (oficina)</text>
+ <text class="t" x="40" y="347">• Balnearios y áreas en el mapa</text>
+ <text class="t" x="40" y="367">• Horarios de guardavidas</text>
+ <text class="t" x="40" y="387">• Habilitaciones y análisis de agua</text>
+ <text class="t" x="40" y="407">• Novedades y alertas locales</text>
+
+ <rect class="caja" x="26" y="434" width="268" height="100"/>
+ <text class="tb" x="40" y="458">Ciudadanos</text>
+ <text class="t" x="40" y="481">• Reportes desde la ficha o el QR</text>
+ <text class="t" x="40" y="501">  (el municipio los verifica)</text>
+ <text class="nota" x="40" y="523">Ríos y usuarios: Administración.</text>
+
+ <!-- motor -->
+ <rect class="caja" x="416" y="52" width="268" height="160"/>
+ <text class="tb" x="430" y="76">Reglas por río (cada estación</text>
+ <text class="tb" x="430" y="95">con sus umbrales)</text>
+ <text class="t" x="430" y="120">• ¿Nivel sobre precaución o cierre?</text>
+ <text class="t" x="430" y="140">• ¿Subió rápido en la última hora?</text>
+ <text class="t" x="430" y="160">• ¿Llovió fuerte aguas arriba?</text>
+ <text class="tc" x="430" y="179">  (lluvia medida; el pronóstico no)</text>
+ <text class="t" x="430" y="200">• ¿Alerta del Servicio Meteorológico?</text>
+
+ <rect class="caja" x="416" y="228" width="268" height="140"/>
+ <text class="tb" x="430" y="252">Reglas por balneario</text>
+ <text class="t" x="430" y="276">• ¿Hay guardavidas en este horario?</text>
+ <text class="t" x="430" y="296">• ¿Habilitación vigente?</text>
+ <text class="t" x="430" y="316">• ¿Análisis de agua apto y reciente?</text>
+ <text class="t" x="430" y="336">• ¿Qué dijo el último parte?</text>
+ <text class="t" x="430" y="356">• ¿Hay una alerta que lo afecte?</text>
+
+ <rect class="caja" x="416" y="384" width="268" height="150"/>
+ <text class="tb" x="430" y="408">Resultado: un estado</text>
+ <circle class="verde" cx="440" cy="432" r="8"/><text class="t" x="456" y="437">Apto</text>
+ <circle class="ambar" cx="540" cy="432" r="8"/><text class="t" x="556" y="437">Precaución</text>
+ <circle class="rojo" cx="440" cy="460" r="8"/><text class="t" x="456" y="465">No apto / cerrado</text>
+ <circle class="gris" cx="440" cy="488" r="8"/><text class="t" x="456" y="493">Sin datos</text>
+ <text class="nota" x="430" y="520">Siempre con ícono + palabra, no solo color.</text>
+
+ <!-- salidas -->
+ <rect class="caja" x="806" y="52" width="268" height="138"/>
+ <text class="tb" x="820" y="76">App del ciudadano</text>
+ <text class="t" x="820" y="99">• Mapa con el semáforo</text>
+ <text class="t" x="820" y="119">• Ficha: motivo, fuente y hora</text>
+ <text class="t" x="820" y="139">• Funciona sin señal (avisa que el</text>
+ <text class="t" x="820" y="158">  dato puede ser viejo)</text>
+ <text class="t" x="820" y="178">• QR en cada cartel del balneario</text>
+
+ <rect class="caja" x="806" y="206" width="268" height="98"/>
+ <text class="tb" x="820" y="230">Notificaciones push</text>
+ <text class="t" x="820" y="253">• A quien sigue un balneario,</text>
+ <text class="t" x="820" y="273">  cuando cambia a precaución,</text>
+ <text class="t" x="820" y="293">  cerrado o crecida</text>
+
+ <rect class="caja" x="806" y="320" width="268" height="78"/>
+ <text class="tb" x="820" y="344">Pantallas de TV</text>
+ <text class="t" x="820" y="367">• Accesos, turismo, oficinas</text>
+ <text class="t" x="820" y="387">• Todo el tramo o una localidad</text>
+
+ <rect class="caja" x="806" y="414" width="268" height="120"/>
+ <text class="tb" x="820" y="438">Paneles de gestión</text>
+ <text class="t" x="820" y="461">• Municipio: «Necesita tu atención»</text>
+ <text class="t" x="820" y="481">• Coordinación: tablero del río</text>
+ <text class="t" x="820" y="501">• Estadísticas, auditoría y CSV</text>
+ <text class="nota" x="820" y="522">Todo queda registrado (quién y cuándo).</text>
+
+ <!-- flechas -->
+ <path class="fl" d="M294,111 C350,111 360,130 414,130"/>
+ <path class="fl" d="M294,235 C350,235 360,262 414,262"/>
+ <path class="fl" d="M294,359 C350,359 360,310 414,310"/>
+ <path class="fl" d="M294,484 C350,484 360,352 414,352"/>
+ <path class="fl" d="M550,212 L550,226"/>
+ <path class="fl" d="M550,368 L550,382"/>
+ <path class="fl" d="M684,440 C740,440 750,121 804,121"/>
+ <path class="fl" d="M684,450 C740,450 750,255 804,255"/>
+ <path class="fl" d="M684,460 C740,460 750,359 804,359"/>
+ <path class="fl" d="M684,470 C740,470 750,474 804,474"/>
+</svg>
+</section>
+<section class="flujo"><h2>2 · Cuando viene una crecida: la cadena de aviso río abajo</h2>
+<p>El agua baja de localidad en localidad. PulsoRío avisa a cada una antes de que llegue, pide confirmación y, si nadie responde, insiste y escala.</p>
+<svg viewBox="0 0 1100 600">
+ <!-- origen -->
+ <rect class="zr" x="10" y="10" width="250" height="580" rx="14"/>
+ <text class="zt" x="26" y="36">1 · SE DETECTA</text>
+ <rect class="cr" x="26" y="52" width="218" height="96"/>
+ <text class="trd" x="40" y="76">Guardavidas / municipio</text>
+ <text class="t" x="40" y="99">ve subir el río y toca</text>
+ <text class="t" x="40" y="119">«Crecida» (confirma en</text>
+ <text class="t" x="40" y="139">una ventana propia)</text>
+ <rect class="cr" x="26" y="164" width="218" height="96"/>
+ <text class="trd" x="40" y="188">Estación automática</text>
+ <text class="t" x="40" y="211">APRHI o INA supera el</text>
+ <text class="t" x="40" y="231">umbral de cierre o sube</text>
+ <text class="t" x="40" y="251">muy rápido</text>
+ <rect class="cr" x="26" y="276" width="218" height="76"/>
+ <text class="trd" x="40" y="300">Coordinación</text>
+ <text class="t" x="40" y="323">emite alerta para</text>
+ <text class="t" x="40" y="343">todo el río</text>
+ <text class="nota" x="30" y="384">La localidad que avisa queda</text>
+ <text class="nota" x="30" y="402">como «Recibido». Si es automática,</text>
+ <text class="nota" x="30" y="420">la más alta también confirma.</text>
+
+ <!-- cadena -->
+ <text class="zt" x="300" y="36">2 · SE AVISA RÍO ABAJO</text>
+ <rect class="caja" x="300" y="52" width="180" height="84"/>
+ <text class="tb" x="314" y="76">La Serranita</text>
+ <text class="tc" x="314" y="98">origen · 14:00</text>
+ <text class="t" x="314" y="122">✔ Recibido</text>
+ <rect class="caja" x="300" y="166" width="180" height="84"/>
+ <text class="tb" x="314" y="190">Villa Los Aromos</text>
+ <text class="tc" x="314" y="212">llega aprox. 14:20</text>
+ <text class="t" x="314" y="236">✔ Playa desalojada</text>
+ <rect class="caja" x="300" y="280" width="180" height="84"/>
+ <text class="tb" x="314" y="304">Villa La Bolsa</text>
+ <text class="tc" x="314" y="326">llega aprox. 14:35</text>
+ <text class="t" x="314" y="350">✔ Sirena activada</text>
+ <rect class="cr" x="300" y="394" width="180" height="84"/>
+ <text class="tb" x="314" y="418">Anisacate</text>
+ <text class="tc" x="314" y="440">llega aprox. 14:50</text>
+ <text class="trd" x="314" y="464">⏳ Pendiente</text>
+ <rect class="caja" x="300" y="508" width="180" height="76"/>
+ <text class="tb" x="314" y="532">Dique Chico</text>
+ <text class="tc" x="314" y="554">llega aprox. 15:10</text>
+ <text class="t" x="314" y="574">✔ Recibido</text>
+ <path class="fl2" d="M390,136 L390,164"/>
+ <path class="fl2" d="M390,250 L390,278"/>
+ <path class="fl2" d="M390,364 L390,392"/>
+ <path class="fl2" d="M390,478 L390,506"/>
+ <text class="nota" x="398" y="154">20 min</text>
+ <text class="nota" x="398" y="268">15 min</text>
+ <text class="nota" x="398" y="382">15 min</text>
+ <text class="nota" x="398" y="496">20 min</text>
+
+ <path class="fl2" d="M244,100 C270,100 270,70 298,70"/>
+ <path class="fl2" d="M244,212 C270,212 275,98 298,98"/>
+ <path class="fl2" d="M244,314 C270,314 275,126 298,126"/>
+
+ <!-- qué recibe cada localidad -->
+ <text class="zt" x="530" y="36">3 · QUÉ PASA EN CADA LOCALIDAD</text>
+ <rect class="caja" x="530" y="52" width="270" height="118"/>
+ <text class="tb" x="544" y="76">Notificación urgente</text>
+ <text class="t" x="544" y="99">a guardavidas y municipio, con</text>
+ <text class="t" x="544" y="119">origen y hora estimada. Queda fija</text>
+ <text class="t" x="544" y="139">en pantalla y vibra. Botón</text>
+ <text class="t" x="544" y="159">«Recibido» sin abrir la app.</text>
+ <rect class="caja" x="530" y="186" width="270" height="138"/>
+ <text class="tb" x="544" y="210">Confirman con un toque</text>
+ <text class="t" x="544" y="233">✔ Recibido</text>
+ <text class="t" x="544" y="253">✔ Playa desalojada</text>
+ <text class="t" x="544" y="273">✔ Sirena activada</text>
+ <text class="t" x="544" y="293">✔ Llegó la crecida → corrige la</text>
+ <text class="t" x="544" y="313">   hora de las que siguen</text>
+ <rect class="cr" x="530" y="340" width="270" height="118"/>
+ <text class="trd" x="544" y="364">Si nadie responde</text>
+ <text class="t" x="544" y="387">• a los 5 min: se reenvía</text>
+ <text class="t" x="544" y="407">• a los 10 min: se escala a municipio,</text>
+ <text class="t" x="544" y="427">  coordinación y administración, con</text>
+ <text class="t" x="544" y="447">  teléfonos para llamar</text>
+ <rect class="caja" x="530" y="474" width="270" height="110"/>
+ <text class="tb" x="544" y="498">Ciudadanos de esa localidad</text>
+ <text class="t" x="544" y="521">Pantalla roja: «Salí del agua».</text>
+ <text class="t" x="544" y="541">«Podría llegar aprox. 14:50</text>
+ <text class="t" x="544" y="561">(estimado)». Push a sus seguidores.</text>
+
+ <path class="fl" d="M480,436 C505,436 505,111 528,111"/>
+ <path class="fl" d="M480,440 C505,440 505,255 528,255"/>
+ <path class="fl2" d="M480,444 C505,444 505,399 528,399"/>
+ <path class="fl" d="M480,448 C505,448 505,529 528,529"/>
+
+ <!-- seguimiento y cierre -->
+ <text class="zt" x="850" y="36">4 · SEGUIMIENTO Y CIERRE</text>
+ <rect class="caja" x="850" y="52" width="235" height="158"/>
+ <text class="tb" x="864" y="76">Tablero en vivo</text>
+ <text class="t" x="864" y="99">Coordinación, municipio y el</text>
+ <text class="t" x="864" y="119">guardavidas que avisó ven cada</text>
+ <text class="t" x="864" y="139">localidad: hora estimada,</text>
+ <text class="t" x="864" y="159">estado, quién confirmó y</text>
+ <text class="t" x="864" y="179">cuándo.</text>
+ <rect class="caja" x="850" y="226" width="235" height="138"/>
+ <text class="tb" x="864" y="250">Cierre</text>
+ <text class="t" x="864" y="273">• Cada municipio marca</text>
+ <text class="t" x="864" y="293">  «Ya pasó» en su localidad</text>
+ <text class="t" x="864" y="313">• Todas en «Ya pasó»: se cierra</text>
+ <text class="t" x="864" y="333">• Coordinación o administración</text>
+ <text class="t" x="864" y="353">  pueden cerrar todo</text>
+ <rect class="caja" x="850" y="380" width="235" height="118"/>
+ <text class="tb" x="864" y="404">Queda registrado</text>
+ <text class="t" x="864" y="427">Cada aviso, confirmación,</text>
+ <text class="t" x="864" y="447">reenvío y cierre con su hora.</text>
+ <text class="t" x="864" y="467">Sirve para revisar después</text>
+ <text class="t" x="864" y="487">qué pasó.</text>
+ <rect class="caja" x="850" y="514" width="235" height="70"/>
+ <text class="tb" x="864" y="538">Aprende</text>
+ <text class="t" x="864" y="561">Los tiempos reales sugieren</text>
+ <text class="t" x="864" y="578">ajustar los minutos por tramo.</text>
+
+ <path class="fl" d="M800,255 C825,255 825,131 848,131"/>
+ <path class="fl" d="M800,300 C825,300 825,295 848,295"/>
+ <path class="fl3" d="M967,364 L967,378"/>
+ <path class="fl3" d="M967,498 L967,512"/>
+</svg>
+<p class="nota">Horarios de ejemplo. Los minutos entre localidades se estiman con la distancia sobre el río y se ajustan a mano en Administrar → Ríos. Hoy el canal es la notificación de la app; Telegram, WhatsApp o SMS se pueden sumar más adelante.</p>
+</section>
+<p class="muted">Para el detalle de cada paso: <a href="cadena.html">Cadena de crecida</a>, <a href="coordinacion/reglas.html">Reglas del semáforo</a> y <a href="glosario.html">Glosario</a>.</p>
+<nav class="anterior-siguiente" aria-label="Anterior y siguiente"><a class="ant" href="demo.html" rel="prev"><small>‹ Anterior</small><b>Acceso de prueba (demo)</b></a><a class="sig" href="ciudadano/index.html" rel="next"><small>Siguiente ›</small><b>Ciudadano: antes de meterte al río</b></a></nav>
+<p class="pie">PulsoRío · Conocé el río antes de entrar. PulsoRío informa, no certifica: respetá siempre a los guardavidas, las banderas y la señalización. Emergencias: 911.</p>
+</main></div>
+<script src="buscar-indice.js"></script><script src="guia.js"></script></body></html>
